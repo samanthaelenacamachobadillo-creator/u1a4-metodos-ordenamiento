@@ -1,0 +1,17 @@
+n	scenario	algoritmo	reps	mean(s)	stdev(s)
+100	aleatoria	bubble	5	0.001856	0.000223
+100	aleatoria	quicksort	5	0.000539	0.000149
+1000	aleatoria	bubble	5	0.242641	0.008726
+1000	aleatoria	quicksort	5	0.007575	0.000799
+5000	aleatoria	bubble	5	5.981444	0.521416
+5000	aleatoria	quicksort	5	0.021761	0.004986
+10000	aleatoria	bubble	5	23.490324	3.079366
+10000	aleatoria	quicksort	5	0.061719	0.017610
+100	invertida	bubble	5	0.001929	0.000025
+100	invertida	quicksort	5	0.000333	0.000064
+1000	invertida	bubble	5	0.257081	0.030218
+1000	invertida	quicksort	5	0.005549	0.001277
+5000	invertida	bubble	5	6.418464	0.854885
+5000	invertida	quicksort	5	0.018303	0.005442
+10000	invertida	bubble	5	24.087996	0.338862
+10000	invertida	quicksort	5	0.040026	0.010747
